@@ -1,0 +1,17 @@
+{
+  "id": "mail",
+  "name": "Mail",
+  "version": "1.0.0",
+  "category": "Communication",
+  "brandHex": "#1D5FD1",
+  "permissions": [
+    "NetworkInternet",
+    "StoragePersonal"
+  ],
+  "services": [
+    "ILumosDisplayService",
+    "ILumosSystemService"
+  ],
+  "sdk": "OpenSystemQuery.LUMOS.Sdk >= 1.0.0",
+  "registrar": "LUMOS.App.Mail.AppModule"
+}
