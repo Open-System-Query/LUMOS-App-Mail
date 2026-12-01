@@ -1,6 +1,6 @@
 ﻿# LUMOS-App-Mail
 
-Native multi-account email client for [LUMOS](https://github.com/Open-System-Query/LUMOS) supporting IMAP, POP3, and SMTP.
+Native multi-account email client for [LUMOS](https://github.com/Open-System-Query/lumos) supporting IMAP, POP3, and SMTP.
 
 [![License: GPL-3.0-only](https://img.shields.io/badge/License-GPL--3.0--only-blue.svg)](LICENSE)
 
